@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="input1">
+    <input type="text" id="input2">
+
+    <button id="addbtn">add</button>
+    <button id="subbtn">substract</button>
+    <button id="mulbtn">multiply</button>
+    <button id="divbtn">divide</button>
+
+    <script>
+        let input1= document.getElementById("input1");
+        let input2= document.getElementById("input2");
+
+        let addbtn= document.getElementById("addbtn");
+        let subbtn= document.getElementById("subbtn");
+        let mulbtn= document.getElementById("mulbtn");
+        let divbtn= document.getElementById("divbtn");
+
+        function add(){
+                inp1val=Number(input1.value);
+                inp2val=Number(input2.value);
+                if(isNaN(inp1val) || isNaN(inp2val)){
+                    alert("please enter a number");
+                    return;
+                }
+                
+                let result= document.createElement("p");
+
+                result.innerText= inp1val + inp2val;
+
+                document.body.appendChild(result);
+                
+
+
+        }
+
+                function sub(){
+                inp1val=Number(input1.value);
+                inp2val=Number(input2.value);
+                if(isNaN(inp1val) && isNaN(inp2val)){
+                    alert("please enter a number");
+                    return;
+                }
+                
+                let result= document.createElement("p");
+
+                result.innerText=inp1val - inp2val;;
+
+                document.body.appendChild(result);
+                
+
+
+        }
+
+                function mul(){
+                inp1val=Number(input1.value);
+                inp2val=Number(input2.value);
+                if(isNaN(inp1val) && isNaN(inp2val)){
+                    alert("please enter a number");
+                    return;
+                }
+                
+                let result= document.createElement("p");
+
+                result.innerText=inp1val * inp2val;
+
+                document.body.appendChild(result);
+                
+
+
+        }
+
+                function div(){
+                inp1val=Number(input1.value);
+                inp2val=Number(input2.value);
+                if(isNaN(inp1val) && isNaN(inp2val)){
+                    alert("please enter a number");
+                    return;
+                }
+                
+                let result= document.createElement("p");
+
+                result.innerText=inp1val / inp2val;
+
+                document.body.appendChild(result);
+                
+
+
+        }
+
+        addbtn.addEventListener("click",add);
+        subbtn.addEventListener("click",sub);
+        mulbtn.addEventListener("click",mul);
+        divbtn.addEventListener("click",div);
+    </script>
+
+
+</body>
+</html>
